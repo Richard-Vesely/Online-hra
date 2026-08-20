@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Asteroidový déšť</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="game-container">
+    <div class="game-header">
+      <h1>ASTEROIDOVÝ DÉŠŤ</h1>
+      <div class="timer">
+        ČAS: <span id="time">0.0</span> s
+      </div>
+    </div>
+
+    <div class="canvas-wrapper">
+      <canvas id="gameCanvas"></canvas>
+
+      <div id="startScreen" class="screen">
+        <h2>ASTEROIDOVÝ DÉŠŤ</h2>
+        <p>Vyhýbej se padajícím asteroidům.</p>
+        <p class="controls">← POHYB →</p>
+        <button id="startButton">START</button>
+      </div>
+
+      <div id="gameOverScreen" class="screen hidden">
+        <h2>KONEC HRY</h2>
+        <p>Vydržel jsi</p>
+        <strong><span id="finalTime">0.0</span> sekund</strong>
+        <p class="record">
+          Rekord: <span id="bestTime">0.0</span> s
+        </p>
+        <button id="restartButton">HRÁT ZNOVU</button>
+      </div>
+    </div>
+
+    <p class="help">
+      Ovládání: šipka doleva a šipka doprava
+    </p>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
